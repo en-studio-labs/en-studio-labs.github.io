@@ -102,11 +102,11 @@
       <tr><td>One-time sign-in code</td><td>To prove you own the email address</td><td>Sent to you by email through Gmail; valid for 10 minutes</td></tr>
       <tr><td>IP address and sign-in times</td><td>To protect sign-in from abuse</td><td>Our server (Supabase sign-in logs)</td></tr>
       <tr><td>Subscription status, plan and renewal dates</td><td>To turn paid features on or off</td><td>Received from Polar, kept on our server</td></tr>
-      <tr><td>Reminder settings: interval, active hours, time zone, language</td><td>To show reminders at the right time and keep your settings on a new phone</td><td>Your phone; a copy on our server</td></tr>
-      <tr><td>Break log: time of each reminder and whether you confirmed it</td><td>To show your history and streak</td><td>Our server</td></tr>
+      <tr><td>Reminder settings: interval, active hours, time zone, language</td><td>To show reminders at the right time</td><td>Your phone only (the Even app’s storage for this plugin). Not sent to us.</td></tr>
+      <tr><td>Break log: time of each reminder and whether you confirmed it</td><td>To show your history and streak</td><td>Your phone only. Not sent to us.</td></tr>
     </tbody>
   </table>
-  <p>Eye Rest Timer does <strong>not</strong> use the microphone, motion sensors or your location, and Even G2 has no camera. It does not read your other notifications, messages or conversations. Reminders are timed inside the plugin while it is open.</p>
+  <p>Eye Rest Timer does <strong>not</strong> use the microphone, motion sensors or your location, and Even G2 has no camera. It does not read your other notifications, messages or conversations. Reminders are timed inside the plugin while it is open. Because your settings and break log stay on your phone, they do not move to a new phone.</p>
   <p>Other apps will be listed here before they are published.</p>
   </section>
 
@@ -153,7 +153,7 @@
     <thead><tr><th>받는 자(연락처)</th><th>항목</th><th>목적</th><th>국가</th><th>시기와 방법</th><th>보유 기간</th></tr></thead>
     <tbody>
       <tr><td>Polar Software Inc.(privacy@polar.sh, 3500 South DuPont Highway, Dover, DE 19901, US)</td><td>이메일 주소, 결제 정보, 청구 국가, IP 주소</td><td>웹사이트 구매의 판매 대행: 결제, 세금, 영수증, 체험·갱신 안내 메일</td><td>미국, 캐나다</td><td>결제할 때 암호화된 네트워크로 전송</td><td>Polar 개인정보처리방침에 따름</td></tr>
-      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 로그인 IP 주소와 시각, 알림 설정, 휴식 기록</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>미국(데이터 보관: AWS 미국 동부 버지니아), 지원·운영 접근: 싱가포르</td><td>플러그인을 쓸 때마다 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
+      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 로그인 IP 주소와 시각, 구독 상태</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>미국(데이터 보관: AWS 미국 동부 버지니아), 지원·운영 접근: 싱가포르</td><td>플러그인을 쓸 때마다 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
       <tr><td>Even Realities</td><td>플러그인 화면 내용, 기기 상태</td><td>Even G2 플러그인 실행과 알림 전달(Even Realities 앱)</td><td>해당 회사 방침에 따름</td><td>플러그인을 쓸 때</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Google LLC</td><td>계정, 구독 결제 정보</td><td>앱 배포, 구독 결제</td><td>미국 등</td><td>앱을 쓸 때 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Google LLC (Gmail)</td><td>이메일 주소, 일회용 로그인 코드</td><td>플러그인 로그인 코드 메일 발송</td><td>미국 등</td><td>로그인 코드를 요청할 때 암호화된 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
@@ -199,11 +199,11 @@
       <tr><td>일회용 로그인 코드</td><td>이메일 주소 확인</td><td>Gmail로 메일 발송, 10분 동안 유효</td></tr>
       <tr><td>IP 주소와 로그인 시각</td><td>로그인 악용 방지</td><td>회사 서버(Supabase 로그인 기록)</td></tr>
       <tr><td>구독 상태, 요금제, 갱신일</td><td>유료 기능 켜기·끄기</td><td>Polar에서 받아 회사 서버에 보관</td></tr>
-      <tr><td>알림 설정: 간격, 알림 시간대, 표준 시간대, 언어</td><td>정해진 시간에 알림 띄우기, 폰을 바꿔도 설정 유지</td><td>이용자의 폰, 사본은 회사 서버</td></tr>
-      <tr><td>휴식 기록: 알림 시각과 확인 여부</td><td>기록과 연속 기록 보여 주기</td><td>회사 서버</td></tr>
+      <tr><td>알림 설정: 간격, 알림 시간대, 표준 시간대, 언어</td><td>정해진 시간에 알림 띄우기</td><td>이용자의 폰에만 저장(Even 앱 안의 이 플러그인 저장 공간). 회사로 보내지 않음</td></tr>
+      <tr><td>휴식 기록: 알림 시각과 확인 여부</td><td>기록과 연속 기록 보여 주기</td><td>이용자의 폰에만 저장. 회사로 보내지 않음</td></tr>
     </tbody>
   </table>
-  <p>눈 휴식 타이머는 마이크, 움직임 센서, 위치를 <strong>쓰지 않으며</strong>, Even G2에는 카메라가 없습니다. 다른 알림, 메시지, 대화 내용을 읽지 않습니다. 알림은 플러그인이 켜져 있는 동안 플러그인 안에서 시간을 재어 띄웁니다.</p>
+  <p>눈 휴식 타이머는 마이크, 움직임 센서, 위치를 <strong>쓰지 않으며</strong>, Even G2에는 카메라가 없습니다. 다른 알림, 메시지, 대화 내용을 읽지 않습니다. 알림은 플러그인이 켜져 있는 동안 플러그인 안에서 시간을 재어 띄웁니다. 설정과 휴식 기록은 폰에만 저장되므로 새 폰으로 옮겨지지 않습니다.</p>
   <p>다른 앱은 출시하기 전에 이곳에 추가합니다.</p>
 
   <h2>14. 변경</h2>
