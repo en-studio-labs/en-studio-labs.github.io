@@ -1,11 +1,11 @@
-// Checkout and subscription links for Eye Rest Coach.
+// Checkout and subscription links for Eye Rest Timer.
 // Fill these in once the Polar account, products and checkout link exist,
 // and only when the plugin can be installed from Even Hub.
 // Until then every [data-checkout] button stays disabled and every
 // [data-portal] link points people to the receipt email or to us.
 const EYE_REST = {
-  checkoutUrl: '', // Polar checkout link, yearly product first
-  portalUrl: '', // https://polar.sh/<org-slug>/portal
+  checkoutUrl: 'https://buy.polar.sh/polar_cl_X4fSr5llROzKtIoPolXhM78mD4thYtNrLXy4O3e6U6C', // Polar checkout link (live), yearly product first
+  portalUrl: 'https://polar.sh/en-studio/portal', // Polar customer portal
 };
 
 (function () {
