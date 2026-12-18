@@ -52,9 +52,9 @@
   <p>We use a small number of providers to run our apps. Each app’s section names the ones it uses. Typical providers:</p>
   <ul>
     <li><strong>Polar</strong> (polar.sh; merchant of record for purchases on this website: checkout, payment, tax, receipts, trial and renewal emails. Polar receives your email address, payment details, billing country and IP address, and its own privacy policy applies to that processing)</li>
-    <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore, with Supabase, Inc., USA; hosts the sign-in service and database our plugins talk to. Supabase may access the data from the United States and Singapore for support and operations under standard contractual clauses.)</li>
+    <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore, with Supabase, Inc., USA; hosts the sign-in service and database our plugins talk to. Our project is stored in the United States (AWS US East, N. Virginia). Supabase may access the data from the United States and Singapore for support and operations under standard contractual clauses.)</li>
     <li><strong>Even Realities</strong> (the Even Realities app runs our Even G2 plugins and delivers their notifications; Even Realities’ own privacy policy applies to its processing)</li>
-    <li><strong>Google</strong> (Google Play billing and distribution)</li>
+    <li><strong>Google</strong> (Google Play billing and distribution; Gmail sends the one-time sign-in codes for our plugins, so Google receives your email address and the code)</li>
     <li><strong>Meta</strong> (the Meta AI app and Wearables Device Access Toolkit connect your glasses to our app; Meta’s own privacy policy applies to Meta’s processing)</li>
     <li><strong>GitHub</strong> (hosts this website; GitHub may log visitors’ IP addresses for security)</li>
     <li>Any cloud or AI provider an app uses to process data on a server, named in that app’s section</li>
@@ -95,7 +95,9 @@
   <table>
     <thead><tr><th>Data</th><th>Why</th><th>Where it goes</th></tr></thead>
     <tbody>
-      <tr><td>Email address and sign-in token</td><td>To sign you in and confirm your subscription</td><td>Our server (Supabase); Polar for billing</td></tr>
+      <tr><td>Email address and sign-in token</td><td>To sign you in and confirm your subscription</td><td>Our server (Supabase, United States); Polar for billing</td></tr>
+      <tr><td>One-time sign-in code</td><td>To prove you own the email address</td><td>Sent to you by email through Gmail; valid for 10 minutes</td></tr>
+      <tr><td>IP address and sign-in times</td><td>To protect sign-in from abuse</td><td>Our server (Supabase sign-in logs)</td></tr>
       <tr><td>Subscription status, plan and renewal dates</td><td>To turn paid features on or off</td><td>Received from Polar, kept on our server</td></tr>
       <tr><td>Reminder settings: interval, active hours, time zone, language</td><td>To show reminders at the right time and keep your settings on a new phone</td><td>Your phone; a copy on our server</td></tr>
       <tr><td>Break log: time of each reminder and whether you confirmed it</td><td>To show your history and streak</td><td>Our server</td></tr>
@@ -148,9 +150,10 @@
     <thead><tr><th>받는 자(연락처)</th><th>항목</th><th>목적</th><th>국가</th><th>시기와 방법</th><th>보유 기간</th></tr></thead>
     <tbody>
       <tr><td>Polar Software Inc.(privacy@polar.sh, 3500 South DuPont Highway, Dover, DE 19901, US)</td><td>이메일 주소, 결제 정보, 청구 국가, IP 주소</td><td>웹사이트 구매의 판매 대행: 결제, 세금, 영수증, 체험·갱신 안내 메일</td><td>미국, 캐나다</td><td>결제할 때 암호화된 네트워크로 전송</td><td>Polar 개인정보처리방침에 따름</td></tr>
-      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 알림 설정, 휴식 기록</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>싱가포르, 미국</td><td>플러그인을 쓸 때마다 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
+      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 로그인 IP 주소와 시각, 알림 설정, 휴식 기록</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>미국(데이터 보관: AWS 미국 동부 버지니아), 지원·운영 접근: 싱가포르</td><td>플러그인을 쓸 때마다 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
       <tr><td>Even Realities</td><td>플러그인 화면 내용, 기기 상태</td><td>Even G2 플러그인 실행과 알림 전달(Even Realities 앱)</td><td>해당 회사 방침에 따름</td><td>플러그인을 쓸 때</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Google LLC</td><td>계정, 구독 결제 정보</td><td>앱 배포, 구독 결제</td><td>미국 등</td><td>앱을 쓸 때 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
+      <tr><td>Google LLC (Gmail)</td><td>이메일 주소, 일회용 로그인 코드</td><td>플러그인 로그인 코드 메일 발송</td><td>미국 등</td><td>로그인 코드를 요청할 때 암호화된 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Meta Platforms, Inc.</td><td>안경 연결 정보</td><td>안경과 앱 연결(Meta AI 앱, Wearables Device Access Toolkit)</td><td>미국 등</td><td>앱을 쓸 때 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>GitHub, Inc.</td><td>방문 기록(IP 주소 등)</td><td>웹사이트 호스팅</td><td>미국</td><td>웹사이트를 방문할 때</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>앱별 클라우드·AI 업체</td><td colspan="5">앱별 세부 사항(13항)에 기재</td></tr>
@@ -189,7 +192,9 @@
   <table>
     <thead><tr><th>항목</th><th>목적</th><th>보관·전송</th></tr></thead>
     <tbody>
-      <tr><td>이메일 주소, 로그인 토큰</td><td>로그인과 구독 확인</td><td>회사 서버(Supabase), 결제는 Polar</td></tr>
+      <tr><td>이메일 주소, 로그인 토큰</td><td>로그인과 구독 확인</td><td>회사 서버(Supabase, 미국), 결제는 Polar</td></tr>
+      <tr><td>일회용 로그인 코드</td><td>이메일 주소 확인</td><td>Gmail로 메일 발송, 10분 동안 유효</td></tr>
+      <tr><td>IP 주소와 로그인 시각</td><td>로그인 악용 방지</td><td>회사 서버(Supabase 로그인 기록)</td></tr>
       <tr><td>구독 상태, 요금제, 갱신일</td><td>유료 기능 켜기·끄기</td><td>Polar에서 받아 회사 서버에 보관</td></tr>
       <tr><td>알림 설정: 간격, 알림 시간대, 표준 시간대, 언어</td><td>정해진 시간에 알림 띄우기, 폰을 바꿔도 설정 유지</td><td>이용자의 폰, 사본은 회사 서버</td></tr>
       <tr><td>휴식 기록: 알림 시각과 확인 여부</td><td>기록과 연속 기록 보여 주기</td><td>회사 서버</td></tr>
