@@ -4,9 +4,7 @@
 // Until then every [data-checkout] button stays disabled and every
 // [data-portal] link points people to the receipt email or to us.
 const EYE_REST = {
-  // Hidden until Even Hub approves the plugin (2026-12-19). To open sales, put back:
-  // 'https://buy.polar.sh/polar_cl_X4fSr5llROzKtIoPolXhM78mD4thYtNrLXy4O3e6U6C' (Polar live link, yearly product first)
-  checkoutUrl: '',
+  checkoutUrl: 'https://buy.polar.sh/polar_cl_X4fSr5llROzKtIoPolXhM78mD4thYtNrLXy4O3e6U6C', // Polar checkout link (live), yearly product first
   portalUrl: 'https://polar.sh/en-studio/portal', // Polar customer portal
 };
 
