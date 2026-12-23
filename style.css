@@ -79,6 +79,10 @@ th { color: var(--slate); font-weight: 600; }
 .status { font-size: 14px; color: var(--slate); margin: 0; display: flex; gap: 10px; align-items: baseline; }
 .status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: #B8901C; transform: translateY(-1px); }
 
+.need { font-weight: 600; font-size: 15px; margin: 0 0 8px; }
+.assure { font-size: 14px; color: var(--slate); margin: 0; }
+.steps + .after-steps { margin-top: 20px; }
+
 /* The lens: real simulator captures, 576x288 */
 .lens {
   position: relative; margin: 0; background: var(--lens); border-radius: 28px;
@@ -162,6 +166,9 @@ footer.site a:hover { color: var(--ink); }
   .lens { border-radius: 20px; }
 }
 @media (max-width: 560px) {
+  header.site .wrap { padding-top: 8px; padding-bottom: 8px; gap: 0 12px; }
+  .lang a { padding: 4px 10px; }
+  main { padding-top: 12px; }
   body { font-size: 16px; }
   h2 { margin-top: 64px; font-size: 23px; }
   .lead { font-size: 18px; }
@@ -179,13 +186,13 @@ footer.site a:hover { color: var(--ink); }
 
 .lens-figure { margin: 0; }
 @media (max-width: 820px) {
-  /* On phones show the lens right under the headline. */
+  /* On phones: headline, price, button, then the lens and the description. */
   .hero > div { display: contents; }
-  .hero h1 { order: 0; margin-bottom: 0; }
-  .hero .lens-figure { order: 1; }
-  .hero > div > :not(h1) { order: 2; }
-  .hero { gap: 24px; }
-  .hero .lead, .hero .price-line, .hero .actions { margin-bottom: 0; }
+  .hero > div > * { order: 1; margin-bottom: 0; }
+  .hero h1 { order: 0; }
+  .hero .lens-figure { order: 2; }
+  .hero .lead { order: 3; }
+  .hero { gap: 16px; }
 }
 footer.site .foot-links a, footer.site .foot-links span { padding: 10px 0; }
 .form-template { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 8px 0 24px; }
