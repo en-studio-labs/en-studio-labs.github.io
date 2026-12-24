@@ -86,11 +86,11 @@ th { color: var(--slate); font-weight: 600; }
 /* The lens: real simulator captures, 576x288 */
 .lens {
   position: relative; margin: 0; background: var(--lens); border-radius: 28px;
-  aspect-ratio: 16 / 10; overflow: hidden;
+  aspect-ratio: 2 / 1; overflow: hidden;
   box-shadow: inset 0 0 0 1px rgba(93,255,154,.08), 0 30px 60px -30px rgba(14,21,18,.55);
 }
-/* Crop to the text area of the 576x288 screen (x -16..344, y 28..253) so it reads at a legible size. */
-.lens img { position: absolute; left: 4.44%; top: -12.44%; width: 160%; max-width: none; height: auto; opacity: 0; filter: drop-shadow(0 0 5px rgba(93,255,154,.35)); }
+/* Show x 0..560, y -9..271 of the 576x288 screen: the cat window and the text, centred. */
+.lens img { position: absolute; left: 0; top: 3.214%; width: 102.857%; max-width: none; height: auto; opacity: 0; filter: drop-shadow(0 0 5px rgba(93,255,154,.35)); }
 .lens img.s1 { opacity: 1; }
 .lens-caption { font-size: 13px; color: var(--slate); margin: 12px 0 0; }
 @media (prefers-reduced-motion: no-preference) {
@@ -186,13 +186,20 @@ footer.site a:hover { color: var(--ink); }
 
 .lens-figure { margin: 0; }
 @media (max-width: 820px) {
-  /* On phones: headline, price, button, then the lens and the description. */
+  /* On phones: headline, lens, free line, install button, then the rest. */
   .hero > div { display: contents; }
-  .hero > div > * { order: 1; margin-bottom: 0; }
+  .hero > div > * { order: 4; margin-bottom: 0; }
   .hero h1 { order: 0; }
-  .hero .lens-figure { order: 2; }
-  .hero .lead { order: 3; }
-  .hero { gap: 16px; }
+  .hero .lens-figure { order: 1; }
+  .hero > div > .price-line { order: 2; }
+  .hero > div > .price-line + .actions { order: 3; }
+  .hero > div > .price-line + .actions .btn:not(.ghost) { flex: 1 0 100%; }
+  .hero > div > .lead { order: 5; }
+  .hero { gap: 10px; padding-top: 0; }
+  /* Keep the install button above the fold, even with the browser bars showing. */
+  .hero h1 { font-size: 30px; }
+  .hero .price-line { font-size: 15px; line-height: 1.5; }
+  .hero .price-line strong { font-size: 19px; }
 }
 footer.site .foot-links a, footer.site .foot-links span { padding: 10px 0; }
 .form-template { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 8px 0 24px; }
