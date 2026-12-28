@@ -50,9 +50,9 @@
       <li><strong>On your Dashboard</strong> (the first screen of the glasses): the cat, the temperature, what to wear and what's coming, with the city and the time of the update.</li>
       <li><strong>Open the card</strong> to see when rain or snow starts or stops, and the next hours.</li>
       <li><strong>From 6 PM</strong> the card shows the next morning, or tonight if rain or snow is coming.</li>
-      <li><strong>In the app:</strong> now, the coming hours and tomorrow morning. Swipe to turn the pages.</li>
+      <li><strong>In the app:</strong> now, the coming hours and tomorrow morning. Swipe to switch pages.</li>
     </ul>
-    <p>The cat has a different picture for different weather. It is puffed up in a heavy coat when it is freezing, melts when it is hot, and holds a closed umbrella when rain is coming later.</p>
+    <p>The cat changes with the weather. It is puffed up in a heavy coat when it is freezing, melts when it is hot, and holds a closed umbrella when rain is coming later.</p>
 
     <h2>Add it to your glasses Dashboard</h2>
     <ol class="steps">
@@ -64,7 +64,7 @@
     <h2>Questions</h2>
     <div class="faq">
       <details><summary>Why are there no Korean cities?</summary><p>We are still checking which source to use for Korean cities and how to show it, so they are not in the first version. You can pick a city in another country.</p></details>
-      <details><summary>How fresh is the weather?</summary><p>The screen shows the time it was updated. Outside the Nordic countries our server asks the source at most once every three hours for each city. If it cannot get new weather, it says so or shows the time of the old one. Forecasts can change or be wrong. For warnings and emergencies, check your official weather service. "Than yesterday" compares our saved forecasts for the same hour, not measured temperatures.</p></details>
+      <details><summary>How up to date is the weather?</summary><p>The screen shows the time it was updated. Outside the Nordic countries our server gets new weather for each city at most once every three hours. If a try fails, it asks again sooner. If it cannot get new weather, it says so or shows the time of the old one. Forecasts can change or be wrong. For warnings and emergencies, check your official weather service. "Than yesterday" compares our saved forecasts for the same hour, not measured temperatures.</p></details>
       <details><summary>Was this tested on real glasses?</summary><p>No. I don't own a G2. I build with the Even Hub simulator, which cannot show Dashboard widgets. If something looks wrong on your glasses, email <a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a>.</p></details>
       <details><summary>What does it send?</summary><p>To get the weather, the app sends the city, language and unit you chose to our server, which also receives your IP address. It does not ask for your location. See the <a href="weather-privacy.html">Privacy Policy</a>.</p></details>
     </div>
@@ -72,7 +72,7 @@
     <h2>Where the weather comes from</h2>
     <p class="small">Weather data: MET Norway (the Norwegian Meteorological Institute), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, from <a href="https://api.met.no/">api.met.no</a>. EN Studio converted the time and units, summarised the data and added clothing tips. The summary and the tips are ours. MET Norway is not responsible for them and does not endorse this app. List of cities: Wikidata (CC0).</p>
 
-    <p>Also for Even G2 from EN Studio: <a href="eye-rest.html?src=weather">Eye Rest Timer</a>, a break timer with a pixel cat.</p>
+    <p>Also for Even G2 from EN Studio: <a href="yoga.html?src=weather">Yoga Glance</a>, where you follow a cat one pose at a time, and <a href="eye-rest.html?src=weather">Eye Rest Timer</a>, a break timer with a pixel cat.</p>
     <p class="small" style="margin-top:56px">Even Realities, Even G2 and Even Hub are trademarks of their owner. EN Studio is an independent developer and is not affiliated with or endorsed by Even Realities.</p>
   </div>
   </section>
@@ -95,7 +95,7 @@
     </div>
     <figure class="lens-figure">
       <div class="lens">
-        <img src="img/lens-ko-weather.png" alt="Even G2 화면: 겉옷을 입은 고양이가 접은 우산을 쥐고 손바닥을 내밀어 본다. 옆에 “뉴욕 -1°, 따뜻한 겉옷, 목도리, 장화, 낮 12시부터 눈, 우산 챙기기”와 세 시각의 하늘과 기온." width="576" height="288">
+        <img src="img/lens-ko-weather.png" alt="Even G2 화면: 겉옷을 입고 장화를 신은 고양이가 접은 우산을 쥐고 손바닥을 내밀어 본다. 옆에 “뉴욕 -1°, 따뜻한 겉옷, 장화, 낮 12시부터 눈, 우산 챙기기”와 세 시각의 하늘과 기온." width="576" height="288">
       </div>
       <figcaption class="lens-caption">Even Hub 시뮬레이터에서 만든 예시 화면이며, 날씨는 지어낸 값이에요.</figcaption>
     </figure>
@@ -116,13 +116,13 @@
     <ol class="steps">
       <li>폰의 날씨 글랜스에서 도시를 골라요.</li>
       <li>Even 앱에서 Dashboard를 열고 위젯을 추가해요.</li>
-      <li>날씨 글랜스를 골라요. Dashboard는 다섯 칸이라, 다 찼으면 하나를 빼고 넣어요.</li>
+      <li>Weather Glance를 골라요. Dashboard는 다섯 칸이라, 다 찼으면 하나를 빼고 넣어요.</li>
     </ol>
 
     <h2>자주 묻는 것</h2>
     <div class="faq">
       <details><summary>왜 한국 도시가 없나요?</summary><p>한국 도시는 어떤 자료로 어떻게 보여 드릴지 확인하고 있어서 첫 판에서는 뺐어요. 다른 나라 도시는 고를 수 있어요.</p></details>
-      <details><summary>날씨는 얼마나 새것인가요?</summary><p>화면에 받은 시각이 적혀 있어요. 북유럽이 아닌 곳은 회사 서버가 한 도시를 3시간에 한 번보다 자주 묻지 않아요. 새로 못 받으면 그렇다고 알리거나 옛 날씨의 시각을 보여 줘요. 날씨는 바뀌거나 틀릴 수 있어요. 특보와 재난 정보는 공식 안내를 확인하세요. "어제보다"는 같은 시각의 예보끼리 견준 값이에요. 잰 기온이 아니에요.</p></details>
+      <details><summary>얼마나 최근 날씨인가요?</summary><p>화면에 받은 시각이 적혀 있어요. 북유럽 밖의 도시는 회사 서버가 노르웨이 기상청에서 새 날씨를 3시간에 한 번까지만 받아요. 못 받으면 더 일찍 다시 물어요. 새로 못 받으면 그렇다고 알리거나 옛 날씨의 시각을 보여 줘요. 날씨는 바뀌거나 틀릴 수 있어요. 특보와 재난 정보는 공식 안내를 확인하세요. "어제보다"는 같은 시각의 예보끼리 견준 값이에요. 잰 기온이 아니에요.</p></details>
       <details><summary>실제 안경에서 확인했나요?</summary><p>아니요. 저는 G2가 없어요. Even Hub 시뮬레이터로 만드는데, 시뮬레이터는 Dashboard 위젯을 보여 주지 못해요. 이상하게 보이면 <a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a>으로 알려 주세요.</p></details>
       <details><summary>무엇을 보내나요?</summary><p>날씨를 받으려고 고른 도시, 언어, 단위를 서버에 보내요. 이때 접속 주소(IP)도 서버에 닿아요. 위치 권한은 쓰지 않아요. <a href="weather-privacy.html#ko">개인정보처리방침</a>에 적혀 있어요.</p></details>
     </div>
@@ -130,7 +130,7 @@
     <h2>자료 출처</h2>
     <p class="small">날씨 자료: 노르웨이 기상청(MET Norway), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://api.met.no/">api.met.no</a>. EN Studio가 시간과 단위를 바꾸고 간추려 옷 안내를 붙였습니다. 간추린 내용과 옷 안내는 EN Studio가 만든 것이며, MET Norway의 책임이 아니고 MET Norway가 이 앱을 보증하지 않습니다. 도시 목록: Wikidata (CC0).</p>
 
-    <p>EN Studio의 다른 Even G2 앱: <a href="eye-rest-ko.html?src=weather">눈 휴식 타이머</a>, 픽셀 고양이가 있는 쉬는 시간 알림.</p>
+    <p>EN Studio의 다른 Even G2 앱: <a href="yoga-ko.html?src=weather">요가 글랜스</a>(고양이를 보며 한 자세씩), <a href="eye-rest-ko.html?src=weather">눈 휴식 타이머</a>(픽셀 고양이가 있는 쉬는 시간 알림).</p>
     <p class="small" style="margin-top:56px">Even Realities, Even G2, Even Hub는 각 소유자의 상표입니다. EN Studio는 독립 개발자이며 Even Realities와 제휴하거나 보증받지 않았습니다.</p>
   </div>
   </section>
