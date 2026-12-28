@@ -103,6 +103,15 @@
   function nice(d) { return d.toLocaleDateString(ko ? 'ko-KR' : 'en-US', { month: 'short', day: 'numeric', weekday: 'short' }); }
   function clock(d) { return d.toLocaleTimeString(ko ? 'ko-KR' : 'en-US', { hour: 'numeric', minute: '2-digit' }); }
 
+  /* On iPhone only Safari (and Safari View Controller) opens a calendar file made in the page. Chrome saves it as a file
+     (it hands over http(s) files only), and a plain web view inside an app does nothing. There the button opens this page in Safari. */
+  var agent = navigator.userAgent;
+  var needSafari = /CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|DuckDuckGo|GSA\//.test(agent) || (/iPhone|iPad|iPod/.test(agent) && !/Safari\//.test(agent));
+  if (needSafari) {
+    $('ics').textContent = ko ? '사파리에서 열어 달력에 넣기' : 'Open in Safari to add it';
+    $('safari').hidden = false;
+  }
+
   var file = '';
   function draw() {
     if (!/^\d\d:\d\d/.test(time.value)) return;   // an emptied time box: keep what was there
@@ -129,6 +138,7 @@
     var hm = time.value.slice(0, 5);
     history.replaceState(null, '', '?app=' + key + '#t=' + hm);
     $('address').value = location.href;
+    if (needSafari) { $('ics').removeAttribute('download'); $('ics').href = 'x-safari-' + location.href; }
     $('byhand').textContent = ko
       ? '새 일정: ‘' + app.title[1] + '’, ' + nice(p.start) + ' ' + clock(p.start) + ', ' + (p.work ? '평일마다 반복' : '매일 반복') + ', ' + nice(p.last) + '에 반복 끝, 알림은 시작할 때'
       : 'New event: “' + app.title[0] + '”, ' + nice(p.start) + ' at ' + clock(p.start) + ', repeat ' + (p.work ? 'every weekday' : 'daily') + ', end repeat ' + nice(p.last) + ', alert at time of event';
@@ -144,7 +154,7 @@
 
   function copy(said) {
     var box = $('address'), done = function (ok) {
-      said.textContent = ok ? (ko ? '복사했어요. 사파리나 크롬에 붙여 넣으세요.' : 'Copied. Paste it into Safari or Chrome.')
+      said.textContent = ok ? (ko ? '복사했어요. iPhone은 사파리, 안드로이드는 크롬에 붙여 넣으세요.' : 'Copied. Paste it into Safari on iPhone, or Chrome on Android.')
                                    : (ko ? '복사가 안 되면 위 주소를 길게 눌러 복사하세요.' : 'If it did not copy, press and hold the address above.');
     };
     var old = function () { box.focus(); box.select(); box.setSelectionRange(0, 999); done(document.execCommand('copy')); };
