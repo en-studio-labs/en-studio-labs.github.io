@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>Put a reminder in your calendar: EN Studio apps for Even G2</title>
+<meta name="description" content="Add a short reminder for our Even G2 apps to your own phone calendar. It ends by itself. Nothing is sent to us.">
+<link rel="canonical" href="https://en-studio-labs.github.io/remind.html">
+<link rel="alternate" hreflang="en" href="https://en-studio-labs.github.io/remind.html">
+<link rel="alternate" hreflang="ko" href="https://en-studio-labs.github.io/remind-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://en-studio-labs.github.io/remind.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EN Studio">
+<meta property="og:title" content="Put a reminder in your calendar: EN Studio apps for Even G2">
+<meta property="og:description" content="Add a short reminder for our Even G2 apps to your own phone calendar. It ends by itself. Nothing is sent to us.">
+<meta property="og:url" content="https://en-studio-labs.github.io/remind.html">
+<link rel="stylesheet" href="style.css">
+<style>.choice{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.choice .btn{min-height:44px;padding:0 16px;font-family:inherit;cursor:pointer}#pick h2{margin-top:40px}input{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;min-height:44px}#address{width:100%;font-size:16px;margin:4px 0 10px}label{display:block;font-weight:600;font-size:15px}#title{font-size:20px}main{padding-bottom:64px}</style>
+</head>
+<body>
+<header class="site"><div class="wrap wide">
+  <a class="brand" href="./">EN Studio</a>
+  <nav><a href="./">Home</a><a href="eye-rest.html">Eye Rest Timer</a><a href="yoga.html">Yoga Glance</a><a href="pilates.html">Pilates Glance</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span class="lang" aria-label="Language"><a href="remind.html" lang="en" hreflang="en" aria-current="true">EN</a><a href="remind-ko.html" lang="ko" hreflang="ko">한국어</a></span></nav>
+</div></header>
+
+<main>
+  <div class="wrap">
+    <h1>Put a reminder in your phone’s calendar.</h1>
+    <p class="lead">Pick an app and a time. The reminder goes into your own calendar and stops by itself.</p>
+    <noscript><p class="notice">This page needs JavaScript. You can also add an event to your calendar by hand.</p></noscript>
+    <p class="need">App</p>
+    <div class="choice"><a class="btn ghost" data-app="yoga" href="?app=yoga">Yoga Glance</a><a class="btn ghost" data-app="pilates" href="?app=pilates">Pilates Glance</a><a class="btn ghost" data-app="eyerest" href="?app=eyerest">Eye Rest Timer</a><a class="btn ghost" data-app="hushlight" href="?app=hushlight">Hushlight Tales</a></div>
+
+    <div id="pick" hidden>
+      <h2>When</h2>
+      <div class="choice"><button type="button" class="btn ghost" data-slot="morning" aria-pressed="false">Morning</button><button type="button" class="btn ghost" data-slot="noon" aria-pressed="false">Noon</button><button type="button" class="btn ghost" data-slot="evening" aria-pressed="false">Evening</button></div>
+      <p><label for="time">Time</label><input type="time" id="time" step="300"></p>
+      <p id="when" aria-live="polite"></p>
+      <p class="small">On your calendar</p>
+      <p><strong id="title"></strong><br><span id="how"></span></p>
+      <div class="notice" id="inapp" hidden><p>This looks like a browser inside another app, where the calendar buttons may do nothing. Copy the address and open it in Safari or Chrome.</p><p class="actions"><button type="button" class="btn" id="inapp-copy" style="font-family:inherit;cursor:pointer">Copy address</button></p><p class="small" id="inapp-copied" aria-live="polite"></p></div>
+      <p class="actions"><a class="btn" id="ics" href="#">Add to iPhone calendar</a><a class="btn ghost" id="google" href="#">Add to Google Calendar</a></p>
+      <p class="small">Google Calendar uses your own notification setting. To be told right on time, set the event’s notification to “At time of event”.</p>
+      <p class="notice">What you pick here is not sent to us. You can delete the reminder from your calendar any time: open the next upcoming event and delete it with all the ones after it.</p>
+      <p class="small">The Google button opens Google Calendar with the event filled in, so Google receives what is in it.</p>
+
+      <h2>If nothing happens</h2>
+      <p>Browsers inside other apps, such as Discord or Reddit, may not open calendar files. Copy this page’s address and open it in Safari or Chrome.</p>
+      <label for="address">This page’s address</label><input id="address" readonly>
+      <p class="actions"><button type="button" class="btn ghost" id="copy" style="font-family:inherit;cursor:pointer">Copy address</button></p>
+      <p class="small" id="copied" aria-live="polite"></p>
+      <p>Or type it into your calendar yourself:<br><span id="byhand"></span></p>
+    </div>
+
+    <h2>To see it on your G2 too</h2>
+    <ol class="terms-list">
+      <li>In the Even Realities app, go to Settings &gt; Notifications &gt; Glasses and turn on Glasses notifications.</li>
+      <li>Your calendar app is listed only after it has sent one notification. After the first reminder rings, open Sources &gt; Mobile apps and switch on your calendar app.</li>
+      <li>Leave notification pop-ups on.</li>
+    </ol>
+    <p class="small">This comes from Even’s <a href="https://support.evenrealities.com/hc/en-us/articles/14274501482639-Notifications">notifications guide</a>. I don’t own a G2, so I have not been able to check it on real glasses.</p>
+    <p class="small" style="margin-top:56px">Even Realities, Even G2 and Even Hub are trademarks of their owner. EN Studio is an independent developer and is not affiliated with or endorsed by Even Realities.</p>
+  </div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <address lang="en">
+    <p><strong>EN Studio</strong>, owner AN EUN NO</p>
+    <p>Business registration no. 704-08-03314</p>
+    <p>15-16 Gangnam-daero 18-gil, Seocho-gu, Seoul, Republic of Korea</p>
+    <p>Phone +82-10-9038-7595</p>
+    <p><a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a></p>
+  </address>
+  <address lang="ko">
+    <p><strong>이엔스튜디오</strong> 대표 안은노</p>
+    <p>사업자등록번호 704-08-03314</p>
+    <p>서울특별시 서초구 강남대로18길 15-16</p>
+    <p>전화 010-9038-7595</p>
+    <p>이메일 <a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a></p>
+  </address>
+  <p class="foot-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><span>© 2026 EN Studio</span></p>
+</div></footer>
+<script src="remind.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<title>폰 달력에 알림 넣기: Even G2 앱 · EN Studio</title>
+<meta name="description" content="Even G2에서 쓰는 우리 앱의 알림을 내 폰 달력에 넣어요. 정해진 날까지만 알리고 끝나요. 우리에게 오는 것은 없어요.">
+<link rel="canonical" href="https://en-studio-labs.github.io/remind-ko.html">
+<link rel="alternate" hreflang="en" href="https://en-studio-labs.github.io/remind.html">
+<link rel="alternate" hreflang="ko" href="https://en-studio-labs.github.io/remind-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://en-studio-labs.github.io/remind.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EN Studio">
+<meta property="og:title" content="폰 달력에 알림 넣기: Even G2 앱 · EN Studio">
+<meta property="og:description" content="Even G2에서 쓰는 우리 앱의 알림을 내 폰 달력에 넣어요. 정해진 날까지만 알리고 끝나요. 우리에게 오는 것은 없어요.">
+<meta property="og:url" content="https://en-studio-labs.github.io/remind-ko.html">
+<link rel="stylesheet" href="style.css">
+<style>.choice{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.choice .btn{min-height:44px;padding:0 16px;font-family:inherit;cursor:pointer}#pick h2{margin-top:40px}input{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;min-height:44px}#address{width:100%;font-size:16px;margin:4px 0 10px}label{display:block;font-weight:600;font-size:15px}#title{font-size:20px}main{padding-bottom:64px}</style>
+</head>
+<body>
+<header class="site"><div class="wrap wide">
+  <a class="brand" href="./">EN Studio</a>
+  <nav><a href="./">홈</a><a href="eye-rest-ko.html">눈 휴식 타이머</a><a href="yoga-ko.html">요가 글랜스</a><a href="pilates-ko.html">필라테스 글랜스</a><a href="privacy.html#ko">개인정보</a><a href="terms.html#ko">약관</a><span class="lang" aria-label="Language"><a href="remind.html" lang="en" hreflang="en">EN</a><a href="remind-ko.html" lang="ko" hreflang="ko" aria-current="true">한국어</a></span></nav>
+</div></header>
+
+<main>
+  <div class="wrap">
+    <h1>폰 달력에 알림을 넣어요.</h1>
+    <p class="lead">앱과 때를 고르면 내 폰 달력에 들어가요. 정해진 날까지만 알리고 저절로 끝나요.</p>
+    <noscript><p class="notice">이 페이지는 자바스크립트가 필요해요. 달력에 일정을 손으로 적어도 돼요.</p></noscript>
+    <p class="need">앱</p>
+    <div class="choice"><a class="btn ghost" data-app="yoga" href="?app=yoga">요가 글랜스</a><a class="btn ghost" data-app="pilates" href="?app=pilates">필라테스 글랜스</a><a class="btn ghost" data-app="eyerest" href="?app=eyerest">눈 휴식 타이머</a><a class="btn ghost" data-app="hushlight" href="?app=hushlight">불 끄고 이야기</a></div>
+
+    <div id="pick" hidden>
+      <h2>언제</h2>
+      <div class="choice"><button type="button" class="btn ghost" data-slot="morning" aria-pressed="false">아침</button><button type="button" class="btn ghost" data-slot="noon" aria-pressed="false">점심</button><button type="button" class="btn ghost" data-slot="evening" aria-pressed="false">저녁</button></div>
+      <p><label for="time">시각</label><input type="time" id="time" step="300"></p>
+      <p id="when" aria-live="polite"></p>
+      <p class="small">달력에 뜨는 글</p>
+      <p><strong id="title"></strong><br><span id="how"></span></p>
+      <div class="notice" id="inapp" hidden><p>앱 안에서 열린 브라우저 같아요. 여기서는 달력 버튼을 눌러도 안 열릴 수 있어요. 주소를 복사해 사파리나 크롬에서 여세요.</p><p class="actions"><button type="button" class="btn" id="inapp-copy" style="font-family:inherit;cursor:pointer">주소 복사</button></p><p class="small" id="inapp-copied" aria-live="polite"></p></div>
+      <p class="actions"><a class="btn" id="ics" href="#">iPhone 달력에 넣기</a><a class="btn ghost" id="google" href="#">Google 달력에 넣기</a></p>
+      <p class="small">Google 달력은 내가 정해 둔 알림 설정을 써요. 시각에 딱 맞춰 받으려면 일정의 알림을 ‘일정 시작 때’로 바꾸세요.</p>
+      <p class="notice">여기서 고른 것은 우리에게 오지 않아요. 달력에서 언제든 지울 수 있어요. 다음에 올 일정을 열고 그 뒤 일정까지 모두 지우면 돼요.</p>
+      <p class="small">Google 버튼은 일정 내용을 채운 Google 달력을 열어요. 그 내용은 Google이 받아요.</p>
+
+      <h2>눌러도 안 열리면</h2>
+      <p>디스코드, 레딧처럼 앱 안에서 열린 브라우저는 달력 파일을 못 열 수 있어요. 이 페이지 주소를 복사해 사파리나 크롬에서 여세요.</p>
+      <label for="address">이 페이지 주소</label><input id="address" readonly>
+      <p class="actions"><button type="button" class="btn ghost" id="copy" style="font-family:inherit;cursor:pointer">주소 복사</button></p>
+      <p class="small" id="copied" aria-live="polite"></p>
+      <p>달력에 손으로 적어도 돼요.<br><span id="byhand"></span></p>
+    </div>
+
+    <h2>안경에도 뜨게 하려면</h2>
+    <ol class="terms-list">
+      <li>Even Realities 앱의 Settings &gt; Notifications &gt; Glasses에서 안경 알림을 켜세요.</li>
+      <li>달력 앱은 알림을 한 번 보낸 뒤에야 목록에 나와요. 첫 알림이 온 다음 Sources &gt; Mobile apps에서 달력 앱을 켜세요.</li>
+      <li>알림 팝업(Notification pop-ups)은 켜 두세요.</li>
+    </ol>
+    <p class="small">Even의 <a href="https://support.evenrealities.com/hc/en-us/articles/14274501482639-Notifications">알림 안내</a>를 보고 적었어요. 저는 G2가 없어 실제 안경에서는 확인하지 못했어요. 한국어 화면에서는 메뉴 이름이 다를 수 있어요.</p>
+    <p class="small" style="margin-top:56px">Even Realities, Even G2, Even Hub는 해당 권리자의 상표입니다. 이엔스튜디오는 독립 개발자이며 Even Realities와 제휴 관계가 아닙니다.</p>
+  </div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <address lang="en">
+    <p><strong>EN Studio</strong>, owner AN EUN NO</p>
+    <p>Business registration no. 704-08-03314</p>
+    <p>15-16 Gangnam-daero 18-gil, Seocho-gu, Seoul, Republic of Korea</p>
+    <p>Phone +82-10-9038-7595</p>
+    <p><a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a></p>
+  </address>
+  <address lang="ko">
+    <p><strong>이엔스튜디오</strong> 대표 안은노</p>
+    <p>사업자등록번호 704-08-03314</p>
+    <p>서울특별시 서초구 강남대로18길 15-16</p>
+    <p>전화 010-9038-7595</p>
+    <p>이메일 <a href="mailto:dmsshturkey@gmail.com">dmsshturkey@gmail.com</a></p>
+  </address>
+  <p class="foot-links"><a href="privacy.html#ko">개인정보처리방침</a><a href="terms.html#ko">이용약관</a><a href="refund.html#ko">환불 정책</a><span>© 2026 EN Studio</span></p>
+</div></footer>
+<script src="remind.js"></script>
+</body>
+</html>
