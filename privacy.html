@@ -20,8 +20,12 @@
 
   <section id="en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: 2026-12-18 · Applies to this website and to every app published by EN Studio (“we”, “us”).</p>
-  <p class="notice"><strong>Upcoming change, effective 2026-12-30:</strong> If you start a trial from a link that carries a channel label (for example <code>?src=discord</code>), that label will be saved with your order and subscription so we can count trials per channel. The label only names the channel and is the same for everyone who uses that link. We will update sections 2, 3, 4 and 9 on that date.</p>
+  <p class="meta">Effective date: 2026-12-30 · Applies to this website and to every app published by EN Studio (“we”, “us”).</p>
+  <p class="meta" data-logs="note">Change log: 2026-12-30, corrected where the request logs of our sign-in server are kept (section 4, and each app’s own policy).</p>
+  <p class="meta" data-change="2026-12-30">Change log: 2026-12-30, added the channel label (sections 2, 3, 4 and 9) and what stays on your phone after you sign in (section 12).</p>
+  <p class="meta">Change log: 2026-12-30, corrected the break log line to match what the app keeps (section 12).</p>
+  <p class="notice" data-next="eye-0.2.6"><strong>Upcoming change from Eye Rest Timer 0.2.6 (posted 2026-12-30; 0.2.6 will not be released before 2027-01-07):</strong> The app will also save on your phone which minutes of each day it was running (the last 8 days it has a record of), to show how long it was on. This is not sent to us.</p>
+  <p class="notice"><strong>Upcoming change, effective 2027-01-06 (posted 2026-12-30):</strong> We will notify you in the app of significant changes only. All changes will still be posted on this page at least 7 days in advance, or 30 days for significant changes.</p>
   <p class="notice"><strong>Upcoming change, effective 2026-12-31 (posted 2026-12-24):</strong> From version 0.2.1, Eye Rest Timer can be used free for 7 days without an email address, account or payment method. The app saves the date those days started on your phone only, and we do not receive it. We are not adding any information that we collect. Sections 2, 4 and 12 below already show the new wording.</p>
   <p class="notice"><strong>Upcoming change (posted 2026-12-26, updated 2026-12-26):</strong> Yoga Glance will add a subscription. The version with it will be released earlier than first announced, on 2027-01-02 or later.</p>
   <p class="notice"><strong>If you used Yoga Glance before that version:</strong> everything stays free for you through 2027-01-31. From 2027-02-01 everything is free for 7 more calendar days, counted from the first day the app appears on your glasses on or after that date. You do not need to subscribe or sign in before then.</p>
@@ -40,7 +44,7 @@
       <tr><td>Account information</td><td>Your email address and a sign-in token</td><td>When you start a trial or subscription on this website and sign in to a plugin. From version 0.2.1, the 7 free days in Eye Rest Timer need no account or email address.</td></tr>
       <tr><td>Plugin settings and activity</td><td>Settings you choose and a log of what the plugin did for you, as listed in each app’s section</td><td>While you use the plugin</td></tr>
       <tr><td>Glasses camera, microphone and sensor data</td><td>Photos, video frames, audio and motion data from your glasses</td><td>Only while you actively use a feature that needs it. See each app’s section for whether it stays on your device or is sent to a server.</td></tr>
-      <tr><td>Purchase information</td><td>Subscription status, plan, renewal dates and an order identifier from Polar (website purchases) or Google Play</td><td>When you start a trial or subscribe. Polar or Google processes your payment; we never receive your card details.</td></tr>
+      <tr><td>Purchase information</td><td>Subscription status, plan, renewal dates and an order identifier from Polar (website purchases) or Google Play, and the channel label of the link you came from, if it had one (for example “discord”)</td><td>When you start a trial or subscribe. Polar or Google processes your payment; we never receive your card details.</td></tr>
       <tr><td>Support messages</td><td>Your email address and what you write to us</td><td>When you contact us</td></tr>
       <tr><td>Technical data</td><td>App version, device model, OS version, crash reports</td><td>Only if an app’s section says it collects them</td></tr>
     </tbody>
@@ -51,6 +55,7 @@
   <ul>
     <li><strong>To provide the features you ask for</strong>: processing glasses data to deliver a result to you (performance of a contract).</li>
     <li><strong>To manage subscriptions</strong>: checking that your subscription is active (performance of a contract).</li>
+    <li><strong>To count trials per channel</strong>: we use the channel label to see which channels bring trials. We do not use it to profile you or to show you ads (legitimate interest).</li>
     <li><strong>To answer support requests</strong> (legitimate interest / your request).</li>
     <li><strong>To fix crashes and keep apps secure</strong>, only where an app collects technical data (legitimate interest).</li>
     <li><strong>To meet legal obligations</strong>, such as tax records (legal obligation).</li>
@@ -60,8 +65,8 @@
   <h2>4. Service providers and transfers</h2>
   <p>We use a small number of providers to run our apps. Each app’s section names the ones it uses. Typical providers:</p>
   <ul>
-    <li><strong>Polar</strong> (polar.sh; merchant of record for purchases on this website: checkout, payment, tax, receipts, trial and renewal emails. Polar receives your email address, payment details, billing country and IP address, and its own privacy policy applies to that processing)</li>
-    <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore, with Supabase, Inc., USA; hosts the sign-in service and database our plugins talk to. Our project is stored in the United States (AWS US East, N. Virginia). Supabase may access the data from the United States and Singapore for support and operations under standard contractual clauses.)</li>
+    <li><strong>Polar</strong> (polar.sh; merchant of record for purchases on this website: checkout, payment, tax, receipts, trial and renewal emails. Polar receives your email address, payment details, billing country, IP address and the channel label if your link had one, and its own privacy policy applies to that processing)</li>
+    <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore, with Supabase, Inc., USA; hosts the sign-in service and database our plugins talk to. Our project is stored in the United States (AWS US East, N. Virginia). Supabase may access the data from the United States and Singapore for support and operations under standard contractual clauses.) <span data-logs="en">Supabase keeps logs of the requests to this server (such as IP address, time, account and device or browser details) separately, in the European Union; it does not say in which country. We can see them for up to 7 days.</span></li>
     <li><strong>Even Realities</strong> (the Even Realities app runs our Even G2 plugins and delivers their notifications; Even Realities’ own privacy policy applies to its processing)</li>
     <li><strong>Google</strong> (Google Play billing and distribution; Gmail sends the one-time sign-in codes for our plugins, so Google receives your email address and the code)</li>
     <li><strong>Meta</strong> (the Meta AI app and Wearables Device Access Toolkit connect your glasses to our app; Meta’s own privacy policy applies to Meta’s processing)</li>
@@ -91,7 +96,7 @@
   <p>Our apps are not directed to children under 14, and we do not knowingly collect their personal information. If you believe a child has given us information, contact us and we will delete it.</p>
 
   <h2>9. Cookies</h2>
-  <p>This website does not use cookies or analytics. Our apps and plugins do not use advertising trackers. The checkout page is run by Polar and may use cookies that are needed for payment and fraud prevention.</p>
+  <p>This website does not use cookies or analytics. If you open a product page through a link with a channel label (such as <code>?src=discord</code>), the subscribe button passes that label to Polar’s checkout, and Polar saves it with the checkout and, if you subscribe, with your order and subscription. The label also stays on links to our other product pages. It is the same for everyone who uses that link and is not stored in your browser. Our apps and plugins do not use advertising trackers. The checkout page is run by Polar and may use cookies that are needed for payment and fraud prevention.</p>
 
   <h2>10. Changes</h2>
   <p>We will post any change here with a new effective date, and notify you in the app for significant changes.</p>
@@ -109,8 +114,10 @@
       <tr><td>IP address and sign-in times</td><td>To protect sign-in from abuse</td><td>Our server (Supabase sign-in logs)</td></tr>
       <tr><td>Subscription status, plan and renewal dates</td><td>To turn paid features on or off</td><td>Received from Polar, kept on our server</td></tr>
       <tr><td>Reminder settings: interval, active hours, time zone, language</td><td>To show reminders at the right time</td><td>Your phone only (the Even app’s storage for this plugin). Not sent to us.</td></tr>
-      <tr><td>Break log: time of each reminder and whether you confirmed it</td><td>To show your history and streak</td><td>Your phone only. Not sent to us.</td></tr>
+      <tr><td>Break log: the number of rests each day (up to 35 days with a record)</td><td>To show your history and streak</td><td>Your phone only. Not sent to us.</td></tr>
+      <tr data-next="eye-0.2.6"><td>Which minutes of each day the plugin was running (from version 0.2.6; the last 8 days it has a record of)</td><td>To show how long it was on each day</td><td>Your phone only (the Even app’s storage for this plugin). Not sent to us.</td></tr>
       <tr><td>Date your 7 free days started (from version 0.2.1)</td><td>To know when the free days end</td><td>Your phone only (the Even app’s storage for this plugin). Not sent to us.</td></tr>
+      <tr><td>After you sign in: email address, sign-in token and subscription status</td><td>To keep you signed in</td><td>Your phone (the Even app’s storage for this plugin)</td></tr>
       <tr><td>The last time the plugin was running</td><td>To tell you if reminders stopped while it was closed</td><td>Your phone only. Not sent to us.</td></tr>
       <tr><td>Whether the glasses are being worn, as reported by the Even app</td><td>To hold reminders while they are off</td><td>Used on your phone while the plugin runs. Not sent to us.</td></tr>
     </tbody>
@@ -126,8 +133,12 @@
 
   <section id="ko" lang="ko">
   <h1>개인정보처리방침</h1>
-  <p class="meta">시행일: 2026-12-18 · 이 웹사이트와 이엔스튜디오(이하 “회사”)가 배포하는 모든 앱에 적용됩니다.</p>
-  <p class="notice"><strong>변경 예고(2026-12-30 시행):</strong> 채널 이름표가 붙은 링크(예: <code>?src=discord</code>)로 들어와 체험을 시작하면, 그 이름표가 주문·구독 기록에 함께 저장됩니다. 채널별 체험 수를 세기 위한 것입니다. 이름표에는 채널 이름만 들어가며, 그 링크를 쓴 모든 사람에게 같은 값입니다. 시행일에 이 방침의 관련 항목(1·2·5·9항)을 고칩니다.</p>
+  <p class="meta">시행일: 2026-12-30 · 이 웹사이트와 이엔스튜디오(이하 “회사”)가 배포하는 모든 앱에 적용됩니다.</p>
+  <p class="meta" data-logs="note">변경 내역: 2026-12-30, 로그인 서버의 접속 기록을 보관하는 곳을 바로잡았습니다(5항과 앱별 방침).</p>
+  <p class="meta" data-change="2026-12-30">변경 내역: 2026-12-30, 채널 이름표(1·2·5·9항)와 로그인한 뒤 폰에 두는 정보(13항)를 더했습니다.</p>
+  <p class="meta">변경 내역: 2026-12-30, 휴식 기록 줄을 앱이 실제로 저장하는 것에 맞게 바로잡았습니다(13항).</p>
+  <p class="notice" data-next="eye-0.2.6"><strong>변경 예고(눈 휴식 타이머 0.2.6부터, 2026-12-30 게시, 0.2.6 공개는 2027-01-07 이후):</strong> 날마다 플러그인이 켜져 있던 시각(분 단위, 기록이 있는 최근 8일)을 폰에만 저장해 하루에 켜 둔 시간을 보여 줍니다. 회사로 보내지 않습니다.</p>
+  <p class="notice"><strong>변경 예고(2027-01-06 시행, 2026-12-30 게시):</strong> 방침을 바꿀 때 앱에서도 알리는 것은 중요한 변경으로 한정합니다. 이 페이지에서 7일 전(중요한 변경은 30일 전)에 알리는 것은 그대로입니다.</p>
   <p class="notice"><strong>변경 예고(2026-12-31 시행, 2026-12-24 게시):</strong> 눈 휴식 타이머는 0.2.1부터 이메일, 계정, 결제 수단 없이 7일 동안 무료로 쓸 수 있습니다. 앱은 무료 이용을 시작한 날짜를 이용자의 폰에만 저장하며, 회사는 받지 않습니다. 회사가 수집하는 정보는 늘지 않습니다. 아래 2·5·13항에는 바뀐 내용을 미리 적었습니다.</p>
   <p class="notice"><strong>변경 예고(2026-12-26 게시, 2026-12-26 고침):</strong> 요가 글랜스에 구독이 생깁니다. 구독이 들어간 판은 처음 알린 것보다 일찍, 2027-01-02 이후에 나옵니다.</p>
   <p class="notice"><strong>그 판이 나오기 전부터 쓰던 분:</strong> 2027-01-31까지 모두 무료입니다. 2027-02-01부터는 그날 이후 앱이 안경에 처음 뜬 날부터 7일(날짜 기준) 더 모두 무료입니다. 그전에 구독하거나 로그인할 필요가 없습니다.</p>
@@ -139,6 +150,7 @@
   <ul>
     <li>앱 기능 제공: 이용자가 실행한 기능에 필요한 안경 카메라·마이크·센서 데이터 처리</li>
     <li>계정과 구독 관리: 로그인, 이 웹사이트 또는 Google Play에서 구매한 구독 상태 확인</li>
+    <li>홍보 경로별 체험·구독 수 집계: 채널 이름표로 어느 경로에서 체험이 시작됐는지 셉니다. 개인별 분석이나 광고에는 쓰지 않습니다.</li>
     <li>문의 응대</li>
     <li>오류 수정과 보안 유지(해당 앱이 기술 정보를 수집하는 경우에 한함)</li>
     <li>법령상 의무 이행(세무 기록 등)</li>
@@ -149,7 +161,7 @@
     <li>안경 카메라 영상·사진, 음성, 움직임 데이터: 이용자가 해당 기능을 실행하는 동안에만</li>
     <li>계정 정보: 이메일 주소와 로그인 토큰(이 웹사이트에서 체험이나 구독을 시작하고 플러그인에 로그인할 때). 눈 휴식 타이머 0.2.1부터 앱의 무료 7일은 계정과 이메일 없이 씁니다.</li>
     <li>플러그인 설정과 이용 기록: 이용자가 고른 설정과 플러그인이 동작한 기록(앱별 세부 사항에 기재)</li>
-    <li>구독 정보: Polar(웹사이트 구매) 또는 Google Play의 구독 상태, 요금제, 갱신일, 주문 식별자. 카드 정보는 Polar 또는 Google이 처리하며 회사는 받지 않습니다.</li>
+    <li>구독 정보: Polar(웹사이트 구매) 또는 Google Play의 구독 상태, 요금제, 갱신일, 주문 식별자, 채널 이름표가 붙은 링크로 들어온 경우 그 이름표(예: discord). 카드 정보는 Polar 또는 Google이 처리하며 회사는 받지 않습니다.</li>
     <li>문의 시: 이메일 주소와 문의 내용</li>
     <li>기술 정보: 앱 버전, 기기 모델, OS 버전, 오류 보고(해당 앱에 한함)</li>
   </ul>
@@ -170,8 +182,8 @@
   <table>
     <thead><tr><th>받는 자(연락처)</th><th>항목</th><th>목적</th><th>국가</th><th>시기와 방법</th><th>보유 기간</th></tr></thead>
     <tbody>
-      <tr><td>Polar Software Inc.(privacy@polar.sh, 3500 South DuPont Highway, Dover, DE 19901, US)</td><td>이메일 주소, 결제 정보, 청구 국가, IP 주소</td><td>웹사이트 구매의 판매 대행: 결제, 세금, 영수증, 체험·갱신 안내 메일</td><td>미국, 캐나다</td><td>결제할 때 암호화된 네트워크로 전송</td><td>Polar 개인정보처리방침에 따름</td></tr>
-      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 로그인 IP 주소와 시각, 구독 상태</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>미국(데이터 보관: AWS 미국 동부 버지니아), 지원·운영 접근: 싱가포르</td><td>로그인할 때와 로그인한 상태로 플러그인을 쓸 때 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
+      <tr><td>Polar Software Inc.(privacy@polar.sh, 3500 South DuPont Highway, Dover, DE 19901, US)</td><td>이메일 주소, 결제 정보, 청구 국가, IP 주소, 채널 이름표(있는 경우)</td><td>웹사이트 구매의 판매 대행: 결제, 세금, 영수증, 체험·갱신 안내 메일</td><td>미국, 캐나다</td><td>결제할 때 암호화된 네트워크로 전송</td><td>Polar 개인정보처리방침에 따름</td></tr>
+      <tr><td>Supabase Pte. Ltd.(privacy@supabase.com)</td><td>이메일 주소, 로그인 토큰, 로그인 IP 주소와 시각, 구독 상태</td><td>플러그인 로그인과 데이터베이스 호스팅</td><td>미국(데이터 보관: AWS 미국 동부 버지니아), 지원·운영 접근: 싱가포르. <span data-logs="ko">이 서버의 접속 기록(IP 주소, 시각, 계정, 기기·브라우저 정보 등)은 Supabase가 유럽연합 안에 따로 보관하며, 어느 나라인지는 밝히지 않습니다. 회사가 볼 수 있는 기간은 최대 7일입니다.</span></td><td>로그인할 때와 로그인한 상태로 플러그인을 쓸 때 암호화된 네트워크로 전송</td><td>삭제 요청 또는 구독·체험 종료 후 12개월 중 먼저 오는 때까지</td></tr>
       <tr><td>Even Realities</td><td>플러그인 화면 내용, 기기 상태</td><td>Even G2 플러그인 실행과 알림 전달(Even Realities 앱)</td><td>해당 회사 방침에 따름</td><td>플러그인을 쓸 때</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Google LLC</td><td>계정, 구독 결제 정보</td><td>앱 배포, 구독 결제</td><td>미국 등</td><td>앱을 쓸 때 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
       <tr><td>Google LLC (Gmail)</td><td>이메일 주소, 일회용 로그인 코드</td><td>플러그인 로그인 코드 메일 발송</td><td>미국 등</td><td>로그인 코드를 요청할 때 암호화된 네트워크로 전송</td><td>해당 회사 방침에 따름</td></tr>
@@ -192,7 +204,7 @@
   <p>암호화 통신(HTTPS/TLS) 사용, 접근 권한 최소화, 가능한 경우 기기 안에서만 처리합니다.</p>
 
   <h2>9. 자동 수집 장치(쿠키)</h2>
-  <p>이 웹사이트는 쿠키와 분석 도구를 쓰지 않으며, 앱과 플러그인은 광고 추적 도구를 쓰지 않습니다. 결제 화면은 Polar가 운영하며 결제와 부정 사용 방지에 필요한 쿠키를 쓸 수 있습니다.</p>
+  <p>이 웹사이트는 쿠키와 분석 도구를 쓰지 않으며, 앱과 플러그인은 광고 추적 도구를 쓰지 않습니다. 채널 이름표가 붙은 링크(예: <code>?src=discord</code>)로 제품 페이지에 들어오면, 구독 버튼이 그 이름표를 Polar 결제 화면으로 넘기고 Polar가 결제 화면 기록과, 구독한 경우 주문·구독 기록에 저장합니다. 이름표는 우리의 다른 제품 페이지로 옮겨 가는 링크에도 이어집니다. 그 링크를 쓴 모든 사람에게 같은 값이며 브라우저에 저장되지 않습니다. 결제 화면은 Polar가 운영하며 결제와 부정 사용 방지에 필요한 쿠키를 쓸 수 있습니다.</p>
 
   <h2>10. 만 14세 미만 아동</h2>
   <p>회사의 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
@@ -218,8 +230,10 @@
       <tr><td>IP 주소와 로그인 시각</td><td>로그인 악용 방지</td><td>회사 서버(Supabase 로그인 기록)</td></tr>
       <tr><td>구독 상태, 요금제, 갱신일</td><td>유료 기능 켜기·끄기</td><td>Polar에서 받아 회사 서버에 보관</td></tr>
       <tr><td>알림 설정: 간격, 알림 시간대, 표준 시간대, 언어</td><td>정해진 시간에 알림 띄우기</td><td>이용자의 폰에만 저장(Even 앱 안의 이 플러그인 저장 공간). 회사로 보내지 않음</td></tr>
-      <tr><td>휴식 기록: 알림 시각과 확인 여부</td><td>기록과 연속 기록 보여 주기</td><td>이용자의 폰에만 저장. 회사로 보내지 않음</td></tr>
+      <tr><td>휴식 기록: 날마다 쉰 횟수(기록이 있는 최근 35일)</td><td>기록과 연속 기록 보여 주기</td><td>이용자의 폰에만 저장. 회사로 보내지 않음</td></tr>
+      <tr data-next="eye-0.2.6"><td>날마다 플러그인이 켜져 있던 시각(분 단위, 0.2.6부터, 기록이 있는 최근 8일)</td><td>하루에 켜 둔 시간 보여 주기</td><td>이용자의 폰에만 저장(Even 앱 안의 이 플러그인 저장 공간). 회사로 보내지 않음</td></tr>
       <tr><td>무료 이용을 시작한 날짜(0.2.1부터)</td><td>무료 7일이 끝나는 날 확인</td><td>이용자의 폰에만 저장(Even 앱 안의 이 플러그인 저장 공간). 회사로 보내지 않음</td></tr>
+      <tr><td>로그인한 뒤의 이메일 주소, 로그인 토큰, 구독 상태</td><td>로그인 유지</td><td>이용자의 폰(Even 앱 안의 이 플러그인 저장 공간)</td></tr>
       <tr><td>플러그인이 마지막으로 켜져 있던 시각</td><td>닫혀 있는 동안 알림이 멈췄음을 알려 주기</td><td>이용자의 폰에만 저장. 회사로 보내지 않음</td></tr>
       <tr><td>안경 착용 여부(Even 앱이 알려 주는 값)</td><td>안경을 벗은 동안 알림 미루기</td><td>플러그인이 켜져 있는 동안 폰에서만 씀. 회사로 보내지 않음</td></tr>
     </tbody>
