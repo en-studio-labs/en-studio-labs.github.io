@@ -17,6 +17,13 @@
       how: ['On your glasses, open Pilates Glance and pick Standing 5.', '안경에서 필라테스 글랜스를 열고 ‘서서 5분’을 고르세요.'],
       id: 'pilatesglance', times: ['08:00', '12:30', '19:00'], slot: 'morning', repeat: 'week'
     },
+    // <bodyweight>
+    bodyweight: {
+      name: ['Bodyweight Glance', '맨몸 운동 글랜스'], title: ['Bodyweight Glance: 5 minutes', '맨몸 운동 글랜스: 5분'],
+      how: ['On your glasses, open Bodyweight Glance and pick One Wall 5.', '안경에서 맨몸 운동 글랜스를 열고 ‘벽 하나로 5분’을 고르세요.'],
+      id: 'bodyweightglance', times: ['08:00', '12:30', '19:00'], slot: 'morning', repeat: 'week'
+    },
+    // </bodyweight>
     eyerest: {
       name: ['Eye Rest Timer', '눈 휴식 타이머'], title: ['Eye Rest Timer: open it', '눈 휴식 타이머 켜기'],
       how: ['Open Eye Rest Timer on your glasses and leave it open. Its reminders come only while it is open.',
